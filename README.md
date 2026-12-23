@@ -4,7 +4,7 @@
 
 ### [⬇ Download the latest version](https://github.com/mikeiem/Lock-It-Down-PC/releases/latest)
 
-Pick the file that ends in **.exe**.
+Pick the file **Lock-It-Down.exe**. (The small file that ends in .sig is for the app itself; you don't need it.)
 
 Have a Mac? There is a [Mac version](https://github.com/mikeiem/Lock-It-Down-Mac) too. On a phone or tablet, use the [web page](https://mikeiem.github.io/Lock-It-Down/).
 
@@ -22,7 +22,7 @@ Have a Mac? There is a [Mac version](https://github.com/mikeiem/Lock-It-Down-Mac
 **Why the blue window?** Windows shows it for programs from makers it doesn't know. Knowing a maker takes a paid certificate, and this app doesn't have one yet. It doesn't mean that a virus was found, and it doesn't prove that a file is fine either. So download the app only from this page. To be sure you have the right file, compare its fingerprint (SHA-256) with the one on the download page. In PowerShell:
 
 ```powershell
-Get-FileHash "Lock-It-Down-1.0.1.exe"
+Get-FileHash "Lock-It-Down.exe"
 ```
 
 The app doesn't ask for administrator rights to run. To remove it, close it, turn off "Start this app when I sign in to Windows" in its settings if you turned that on, and delete the file. Its history is in the folder `%LOCALAPPDATA%\NetworkTester`; you can delete that too.
@@ -48,7 +48,11 @@ There is a **Basic** view for everyone and an **Advanced** view for people who w
 
 ## New versions
 
-The app looks here once a day and tells you when there is a new version. It never replaces itself: you download the new file and use it instead of the old one. Your history and settings stay.
+The app looks here when it starts and once a day, and tells you when there is a new version. Press **INSTALL AND RESTART**: it takes about a minute, and your history and settings stay. It never installs anything by itself.
+
+Before it installs, the app checks that the new version was signed with its maker's own key. If a new version doesn't start on your PC, the old one comes back by itself.
+
+**Do you have version 1.0.0 or 1.0.1?** Those can't do this yet. Download the new file once and use it instead of the old one.
 
 ## Found a problem, or have an idea?
 
