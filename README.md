@@ -22,7 +22,7 @@ Have a Mac? There is a [Mac version](https://github.com/mikeiem/Lock-It-Down-Mac
 **Why the blue window?** Windows shows it for programs from makers it doesn't know. Knowing a maker takes a paid certificate, and this app doesn't have one yet. It doesn't mean that a virus was found, and it doesn't prove that a file is fine either. So download the app only from this page. To be sure you have the right file, compare its fingerprint (SHA-256) with the one on the download page. In PowerShell:
 
 ```powershell
-Get-FileHash "Lock-It-Down-1.0.0.exe"
+Get-FileHash "Lock-It-Down-1.0.1.exe"
 ```
 
 The app doesn't ask for administrator rights to run. To remove it, close it, turn off "Start this app when I sign in to Windows" in its settings if you turned that on, and delete the file. Its history is in the folder `%LOCALAPPDATA%\NetworkTester`; you can delete that too.
