@@ -1,0 +1,33 @@
+name: Something's wrong
+description: The app crashes, says something that isn't true, or doesn't do what you expect.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this.** Please leave out passwords, internet addresses, and the names of your devices and Wi-Fi. Check your screenshots for them too.
+  - type: textarea
+    id: what
+    attributes:
+      label: What went wrong?
+      description: What did you do, and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+  - type: input
+    id: app
+    attributes:
+      label: Version of Lock It Down
+      description: "In the app: Settings → MORE SETTINGS → New versions"
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows
+      description: "Press the Windows key, type winver and press Enter"
+      placeholder: "Windows 11 26H2"

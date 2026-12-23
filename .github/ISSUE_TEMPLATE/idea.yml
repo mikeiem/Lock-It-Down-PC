@@ -1,0 +1,18 @@
+name: I have an idea
+description: Something the app could do, or do better.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everybody can read this.** Please leave out passwords, internet addresses, and the names of your devices and Wi-Fi.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like the app to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: How would it help you?
