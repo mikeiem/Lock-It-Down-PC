@@ -31,7 +31,7 @@ The app doesn't ask for administrator rights to run. To remove it, close it, tur
 
 - **Do this next:** one step at a time, the biggest risk first.
 - **Your PC:** checks its own protection, such as Microsoft Defender, the firewall, disk encryption, updates and backups, and shows what starts with Windows.
-- **Your home internet:** looks for doors open to strangers, tests your speed, and records when the internet drops and where it broke.
+- **Your home internet:** looks for doors open to strangers, tells you if your router is one that criminals go after or if something at home may be infected, tests your speed, and records when the internet drops and where it broke.
 - **Your network:** shows the devices on your network and tells you when a new one joins.
 - **Is this a scam?** Answer a few questions about a strange call, message or offer, and get a plain answer.
 - **Scammed or hacked?** What to do in the first hour, in order.
@@ -43,7 +43,7 @@ There is a **Basic** view for everyone and an **Advanced** view for people who w
 
 - No account, no ads, and nothing about how you use the app is collected.
 - Your history, ticks and settings stay on your PC.
-- To do its checks, the app asks a few outside services, such as Cloudflare, Google and Shodan. They see your internet address, as every website does. The app lists all of them and what each one is asked: **Settings → IS THIS SAFE TO RUN?**
+- To do its checks, the app asks a few outside services, such as Cloudflare, Google, Shodan, GreyNoise and Spamhaus. They see your internet address, as every website does. The app lists all of them and what each one is asked: **Settings → IS THIS SAFE TO RUN?**
 - A speed test runs when the app starts and once a day, not while you are visiting someone, and can use up to 2 GB on a very fast line. It skips connections that Windows calls metered. **You can turn it off in Settings**; do that if your internet has a data limit.
 
 ## New versions

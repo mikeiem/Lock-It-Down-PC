@@ -22,7 +22,7 @@ body:
     attributes:
       label: Version of Lock It Down
       description: "In the app: Settings → MORE SETTINGS → New versions"
-      placeholder: "1.0.2"
+      placeholder: "1.0.3"
     validations:
       required: true
   - type: input
